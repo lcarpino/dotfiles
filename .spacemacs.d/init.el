@@ -114,27 +114,13 @@
 (setq dotspacemacs/additional/packages
       '(;; visual
         pretty-mode
-        all-the-icons
-        all-the-icons-dired
-        spaceline-all-the-icons
+        nerd-icons
+        nerd-icons-dired
         ;; build
         bazel
         ;; ai
         (aidermacs :variables
                    aidermacs-backend 'vterm)))
-
-
-;;;; display
-
-(defun module/display ()
-  (module/display/modeline))
-
-;;;; modeline w/ spaceline and all-the-icons
-(defun module/display/modeline ()
-  "Modeline configuration."
-  (use-package spaceline-all-the-icons
-    :after spaceline
-    :config (spaceline-all-the-icons-theme)))
 
 ;;;; misc
 
@@ -717,7 +703,7 @@ Put your configuration code here, except for variables that should be set
 before packages are loaded."
   ;; add all-the-icons to dired mode and fix slow loading
   (setq inhibit-compacting-font-caches t)
-  (add-hook 'dired-mode-hook 'all-the-icons-dired-mode)
+  (add-hook 'dired-mode-hook 'nerd-icons-dired-mode)
 
   (setq-default fill-column 120)
 
@@ -745,7 +731,6 @@ before packages are loaded."
   ;; aidermacs
   (spacemacs/set-leader-keys "aa" 'aidermacs-transient-menu)
 
-  (module/display)
   (module/misc))
 
 
