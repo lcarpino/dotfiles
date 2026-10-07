@@ -38,7 +38,7 @@
                          auto-completion-complete-with-key-sequence-delay 0.1
                          auto-completion-private-snippets-directory nil)
         (shell :variables
-               shell-default-shell 'eshell
+               shell-default-shell 'vterm
                shell-default-position 'bottom
                shell-default-height 30)
         (version-control :variables
