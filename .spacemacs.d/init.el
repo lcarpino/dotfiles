@@ -17,6 +17,7 @@
 (setq dotspacemacs/layers/core
       ;; core _spacemacs_ configuration
       '(helm
+        tree-sitter
         better-defaults
         git
         (org :variables
