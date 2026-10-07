@@ -43,7 +43,11 @@
         (version-control :variables
                          version-control-global-margin t
                          version-control-diff-tool 'git-gutter)
-        treemacs
+        (treemacs :variables
+                  treemacs-width 28
+                  treemacs-use-follow-mode t
+                  treemacs-use-filewatch-mode t
+                  treemacs-use-git-mode 'deferred)
         (unicode-fonts :variables
                        unicode-fonts-enable-ligatures t
                        unicode-fonts-ligature-mode '(prog-mode)))
@@ -135,23 +139,8 @@
 ;;;; misc
 
 (defun module/misc ()
-  (module/misc/neotree)
   (module/misc/projectile)
   (module/misc/shell))
-
-;;;; neotree
-(defun module/misc/neotree ()
-  "Neotree configuration."
-
-  (setq neo-theme 'icons
-        neo-window-width 28)
-
-  (setq neo-hidden-regexp-list '("\\.pyc$" "~$" "^#.*#$" "\\.elc$"
-                                 ;; hide python bytecode
-                                 "__pycache__"))
-
-  (evil-global-set-key 'normal (kbd "M-f") 'winum-select-window-0)
-  (evil-global-set-key 'normal (kbd "M-p") 'neotree-find-project-root))
 
 ;;;; projectile
 
