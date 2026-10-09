@@ -68,7 +68,7 @@
       '(emacs-lisp
         (c-c++ :variables
                c-c++-backend 'lsp-clangd
-               c-c++-enable-organize-includes-on-save t
+               c-c++-enable-organize-includes-on-save nil ;; this is broken
                c-c++-enable-clang-format-on-save t)
         (cmake :variables
                cmake-enable-cmake-ide-support t)
