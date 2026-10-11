@@ -685,7 +685,10 @@ It is mostly for variables that should be set before packages are loaded.
 If you are unsure, try setting them in `dotspacemacs/user-config' first."
   (setq custom-file "~/.elisp/.custom-settings.el")
   (set-language-environment "UTF-8")
-  (set-default-coding-systems 'utf-8))
+  (set-default-coding-systems 'utf-8)
+
+  ;; Make lsp-mode use native plists for json parsing
+  (setq lsp-use-plists t))
 
 
 (defun dotspacemacs/user-load ()
