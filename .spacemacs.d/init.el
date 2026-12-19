@@ -688,6 +688,7 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
   (set-default-coding-systems 'utf-8)
 
   ;; Make lsp-mode use native plists for json parsing
+  (setenv "LSP_USE_PLISTS" "true")
   (setq lsp-use-plists t))
 
 
